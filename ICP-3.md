@@ -11,6 +11,8 @@ We will iterate through the list length and if the column index of Matrix A matc
 With this it forms two sets of data with the same key values and we will add the values if the key values are identical and forms the multiplied matrix with the row and column as the key and the corresponding value.
 Below are screen shots for the code, command and the resulting matrix. 
 Screenshots:
+
+
 Mapper: Produces the key value pairs with Matrix as the key and row, column and value as the value in the key value pairs.
  ![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Mapper.PNG)
 Reducer: The key value pairs are read and performs the multiplication and the addition and produces the resulting multiplied matrix.

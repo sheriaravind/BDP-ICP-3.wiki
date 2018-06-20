@@ -12,17 +12,17 @@ With this it forms two sets of data with the same key values and we will add the
 Below are screen shots for the code, command and the resulting matrix. 
 Screenshots:
 Mapper: Produces the key value pairs with Matrix as the key and row, column and value as the value in the key value pairs.
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Mapper.PNG)
 Reducer: The key value pairs are read and performs the multiplication and the addition and produces the resulting multiplied matrix.
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Reducer.PNG)
 
 Input: Input is given as a text file with matrix, row, column and the value in each line.
  
-
+![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Input.PNG)
 Command: $ hadoop jar /usr/local/hadoop-2.9.0/share/hadoop/tools/lib/hadoop-streaming-2.9.0.jar -mapper mapper.py -reducer reducer.py -file /home/aravind/PycharmProjects/MapReduce/mapper.py  -file /home/aravind/PycharmProjects/MapReduce/reducer.py -input /matrixinput -output /matrixmul10
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Command.PNG)
 
 Output: Result is produced as the below screenshot.
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/BDP-ICP-3/master/Source/Screenshots/Output.PNG)
 
 
